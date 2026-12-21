@@ -1,0 +1,18 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+target/
+data/
+web/node_modules/
+web/dist/
+.git/
+.env
+.env.*
+fly.toml
+deploy.env
+deploy.sh
+CLAUDE.local.md
+.claude/
+.agents/
+.taste-skill/
+*.log
+trainer/.venv/
+trainer/out/
